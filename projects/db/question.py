@@ -528,5 +528,11 @@ def _(mo):
     return
 
 
+@app.cell
+def _(ask):
+    ask("SHOW TABLES")
+    return
+
+
 if __name__ == "__main__":
     app.run()
